@@ -322,3 +322,15 @@ body {
     text-align: left;
   }
 }
+/* Venue line under the title */
+.publication-venue {
+  font-family: 'Google Sans', sans-serif;
+  color: #555;
+  margin-top: -0.75rem;
+  margin-bottom: 1rem;
+}
+
+.pseudo-comment {
+  color: #888;
+  font-style: italic;
+}
